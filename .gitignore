@@ -1,0 +1,15 @@
+# Vercel local metadata and secrets
+.vercel/
+.env*
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Mutable runtime data
+data/history.sqlite3
+data/feature_scaling.json
+data/dataset_source.txt
